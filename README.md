@@ -1,6 +1,4 @@
-Here’s a **simple GitHub README.md** for your CIFAR-10 classification project using **CNN** and **ResNet50 (Transfer Learning / Fine-tuning)** 👇
 
----
 
 # 🧠 CIFAR-10 Image Classification (CNN + ResNet50 Fine-Tuning)
 
